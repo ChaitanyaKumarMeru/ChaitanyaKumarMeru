@@ -31,9 +31,6 @@ A menu-driven C application for adding, viewing, searching, updating and deletin
 
 [View source code →](https://github.com/kckmeru1-collab/student-record-management-system-c)
 
-### Snake Game
-
-A small game project included in my programming portfolio as part of my learning and practice.
 
 ## Technical skills
 
