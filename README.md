@@ -58,7 +58,7 @@ Overall SGPA after Semesters 1–2: **8.72/10**
 
 ## Connect
 
-The best place to find my work and follow what I build is [my GitHub profile](https://github.com/kckmeru1-collab).
+The best place to find my work and follow what I build is [my LINKEDIN profile](https://www.linkedin.com/in/kothakonda-chaitanya-kumar-meru-a36073406?utm_source=share_via&utm_content=profile&utm_medium=member_android).
 
 <p align="center">
   <img src="./assets/meru-footer.svg" width="100%" alt="Learn · Build · Improve" />
