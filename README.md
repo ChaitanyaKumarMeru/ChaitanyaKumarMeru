@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kckmeru1-collab">GitHub Profile</a>
+  <a href="https://github.com/ChaitanyaKumarMeru">GitHub Profile</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/kckmeru1-collab/student-record-management-system-c">Featured C Project</a>
+  <a href="https://github.com/ChaitanyaKumarMeru/student-record-management-system-c">Featured C Project</a>
 </p>
 
 ---
