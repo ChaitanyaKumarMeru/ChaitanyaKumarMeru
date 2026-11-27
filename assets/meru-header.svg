@@ -1,0 +1,62 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img">
+  <defs>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#8AA0AE" stroke-opacity=".10"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#172B3A"/>
+      <stop offset="1" stop-color="#263746"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop offset="0" stop-color="#287C78"/>
+      <stop offset="1" stop-color="#72B8AC"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="330" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="18" fill="url(#grid)"/>
+
+  <path d="M0 267 C210 230 340 303 540 266 S920 214 1200 250"
+        fill="none" stroke="#6FAAA3" stroke-opacity=".15" stroke-width="2"/>
+
+  <rect x="66" y="55" width="5" height="217" rx="2.5" fill="url(#accent)"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="96" y="82" fill="#9CB2BF" font-size="17" letter-spacing="4">
+      MERU / DEVELOPER PROFILE
+    </text>
+
+    <text x="93" y="164" fill="#F2F6F7" font-size="48" font-weight="700">
+      CHAITANYA KUMAR MERU
+    </text>
+
+    <text x="96" y="207" fill="#D7E1E5" font-size="25" letter-spacing="2">
+      COMPUTER SCIENCE &amp; ENGINEERING
+    </text>
+
+    <rect x="96" y="234" width="235" height="3" rx="1.5" fill="url(#accent)"/>
+
+    <text x="96" y="264" fill="#AFC1C9" font-size="16" letter-spacing="1.4">
+      LEARNING · BUILDING · IMPROVING
+    </text>
+  </g>
+
+  <g transform="translate(930 89)">
+    <circle cx="90" cy="72" r="83" fill="#172B3A" fill-opacity=".42"
+            stroke="#6FAAA3" stroke-opacity=".35"/>
+    <circle cx="90" cy="72" r="64" fill="none"
+            stroke="#6FAAA3" stroke-opacity=".22" stroke-dasharray="3 8"/>
+    <path d="M66 48L39 72L66 96M114 48L141 72L114 96"
+          fill="none" stroke="#DCE7EA" stroke-width="5"
+          stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M99 39L81 105" stroke="#66B3A8" stroke-width="5"
+          stroke-linecap="round"/>
+    <circle cx="161" cy="15" r="5" fill="#72B8AC"/>
+  </g>
+
+  <text x="1090" y="295" fill="#8FA6B2" font-family="Arial"
+        font-size="13" letter-spacing="2" text-anchor="end">
+    01 — PROFILE
+  </text>
+</svg>
